@@ -1,11 +1,11 @@
 > Here about RETIRED MACHINES
 
 
-![image](https://user-images.githubusercontent.com/60196040/134277306-3ae9f238-4156-4d38-9b29-1c290302390f.png)
+![image](https://user-images.githubusercontent.com/60196040/134278150-353da0e7-6559-4c78-8496-d211e0bc8039.png)
 
 > [[Lame]]
 
-![image](https://user-images.githubusercontent.com/60196040/134277820-5c95e9c7-eaf5-4915-8788-ca5ed8d81f2e.png)
+![image](https://user-images.githubusercontent.com/60196040/134278088-dab014e1-a09c-49f4-ac7f-49c614956072.png)
 
 > [[Legacy]]
 
