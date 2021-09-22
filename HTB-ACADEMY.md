@@ -1,17 +1,3 @@
-> [[ HyperText Transfer Protocol (HTTP) ]]
+> [[ WEB REQUESTS   ]]
 
-> [[ Hypertext Transfer Protocol Secure (HTTPS) ]]
 
-> [[ Request and Response ]]
-
-> [[ Headers ]]
-
-> [[ HTTP Methods and Codes ]]
-
-> [[ GET Method ]]
-
-> [[ POST Method ]]
-
-> [[ PUT and DELETE Methods ]]
-
-> [[ cURL ]]
